@@ -1,6 +1,6 @@
 # Draws the "snake eating my contributions" animation used at the bottom of README.md.
 # Runs once a day (and on demand). It writes the SVGs to a separate branch called "output",
-# so master never gets extra commits.
+# so main never gets extra commits.
 name: Generate contribution snake
 
 on:
@@ -8,7 +8,7 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:
   push:
-    branches: [master]
+    branches: [main]
 
 permissions:
   contents: write
