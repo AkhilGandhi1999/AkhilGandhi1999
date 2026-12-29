@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **Kubernetes, AWS, Terraform**
 
-- 🌐 More about me at [my website](https://akhilgandhi1999.github.io/Personal-Website/)
+- 🌐 More about me at [my website](https://akhilgandhi1999.github.io/Personal-Website/?ref=github)
 
 - 📫 How to reach me **[LinkedIn](https://www.linkedin.com/in/ak-gandhi/)**
 
